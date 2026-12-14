@@ -1,0 +1,111 @@
+{
+  "audited": {
+    "both_inside_3": 74,
+    "deep_fields": 63,
+    "eligible": 1218050,
+    "localized": 63,
+    "raw": 3254340,
+    "stage1": 1705,
+    "stage2": 575,
+    "strict_eligible": 829821,
+    "strict_parent": 1460181,
+    "strict_stage1": 1259
+  },
+  "confirmed": 0,
+  "controls_per_draw": 7,
+  "direct_union": 3254340,
+  "dispositions": {
+    "close": 8,
+    "diffuse": 23,
+    "lead": 2,
+    "optical": 10,
+    "prior": 7,
+    "radio": 5,
+    "unstable": 8
+  },
+  "lead_ids": [
+    "3061588035898344064",
+    "133847437396606720"
+  ],
+  "limits": {
+    "eligible": {
+      "lead_cp95": [
+        1.9885009144728313e-07,
+        5.931342861951795e-06
+      ],
+      "lead_fraction": 1.6419687204958746e-06,
+      "leads": 2,
+      "n": 1218050,
+      "zero_upper": {
+        "95": {
+          "clopper_pearson": 2.4594463196347632e-06,
+          "poisson": 2.459449344077822e-06
+        },
+        "99": {
+          "clopper_pearson": 3.7807655518642137e-06,
+          "poisson": 3.7807726989763073e-06
+        }
+      }
+    },
+    "raw": {
+      "lead_cp95": [
+        7.442655246343147e-08,
+        2.220014463233878e-06
+      ],
+      "lead_fraction": 6.145639361590984e-07,
+      "leads": 2,
+      "n": 3254340,
+      "zero_upper": {
+        "95": {
+          "clopper_pearson": 9.205340851653317e-07,
+          "poisson": 9.205345088570927e-07
+        },
+        "99": {
+          "clopper_pearson": 1.4150847568583048e-06,
+          "poisson": 1.415085758091684e-06
+        }
+      }
+    },
+    "strict_eligible": {
+      "lead_cp95": [
+        2.9188148906397004e-07,
+        8.706293193178768e-06
+      ],
+      "lead_fraction": 2.410158335351841e-06,
+      "leads": 2,
+      "n": 829821,
+      "zero_upper": {
+        "95": {
+          "clopper_pearson": 3.610088038410831e-06,
+          "poisson": 3.6100945547943364e-06
+        },
+        "99": {
+          "clopper_pearson": 5.5495792557645624e-06,
+          "poisson": 5.549594654736492e-06
+        }
+      }
+    }
+  },
+  "mizuki_w3_rank": 2,
+  "mizuki_w3_ratio": 9.32507487067792,
+  "no_w4_fit": 3,
+  "perfect": 5,
+  "screened": {
+    "both_inside_3": 82,
+    "deep_fields": 63,
+    "eligible": 1314247,
+    "localized": 70,
+    "raw": 3504340,
+    "stage1": 1831,
+    "stage2": 627,
+    "strict_eligible": 893984,
+    "strict_parent": 1572682,
+    "strict_stage1": 1349
+  },
+  "strict_deep_fields": 55,
+  "vetoes": {
+    "Gaia-companion": 7,
+    "known-disk": 5
+  },
+  "within_ten_deg": 29
+}

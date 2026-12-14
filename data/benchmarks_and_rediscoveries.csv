@@ -1,0 +1,41 @@
+sample,gaia_dr3,kind,reference,evidence,w1_w3,w3snr,w4snr
+control,3496509309189181184,benchmark,Suazo et al. 2024,Field A J124512.94-265202.7,1.9700000000000006,22.5,16.6
+control,4843191593270342656,benchmark,Suazo et al. 2024,Field B J035603.82-403148.3,2.876999999999999,13.9,3.8
+control,4649396037451459712,benchmark,Suazo et al. 2024,Field C J045602.99-741013.8,3.1739999999999995,10.5,5.0
+control,2660349163149053824,benchmark,Suazo et al. 2024,Field D J232751.31+050626.3,3.1419999999999995,10.4,4.8
+control,3190232820489766656,benchmark,Suazo et al. 2024,Field E J040207.77-105440.7,2.535,10.3,3.6
+control,2956570141274256512,benchmark,Suazo et al. 2024,Field F J051346.50-251111.4,1.024000000000001,5.7,4.5
+control,2644370304260053376,benchmark,Suazo et al. 2024,Field G J233532.45-000424.7,1.4460000000000015,5.0,3.5
+2,6074647919231574272,disk,Luhman 2022,Exact ID in Sco-Cen membership and disk tables. LCC full disk.,,19.7,7.0
+2,6074647919231574272,population,Ratzenböck et al. 2023,SigMA group 21 in Lower Centaurus Crux.,,19.7,7.0
+5,2167708000469464192,population,Kerr et al. 2023,SCYA 96 non-founding candidate with weight 0.221.,,10.5,6.0
+5,5955462473704218240,population,Kounkel et al. 2019 and 2020,Theia 598 in both catalogs. Group age cannot be assigned to the star.,,8.7,4.0
+6,2729864278282260992,excess,Theissen & West 2017,Table 4 and Fig. 10 list. SDSS 1237678920195637464 and 2MASS J22354702+1142160.,,29.9,9.7
+6,2729864278282260992,excess,Sgro & Song 2021,Table 1 SDSS J223547.06+114215.6. Class II spectral index.,,29.9,9.7
+6,5324420379321244032,population,Luhman 2024,IC 2391 Table 3 Class III. W3 and W4 excess entries blank.,,7.0,4.1
+6,5324420379321244032,population,Žerjal et al. 2023,Table C.1 IC 2391 photometry.,,7.0,4.1
+6,2126260427884221696,population,Kerr et al. 2023,Cep-Her weight 0.120.,,6.3,4.2
+6,5322021794702069888,population,Kerr et al. 2023,SCYA 114 weight 0.139.,,20.5,5.8
+7,528932957743584000,rejection,Sgro & Song 2021,Table 3 A3 extended emission. TIC 461357617 connects DR2 and DR3.,,25.7,11.7
+7,2069512953444508928,binary,El-Badry et al. 2021,Paired with 2069512953442876672 at projected 157 au.,,9.7,4.5
+7,1387779494698794112,excess,Theissen & West 2014,Entry 140 SDSS J152831.00+380305.8 M5.,,19.4,5.7
+7,665240376308397440,population,Rampalli et al. 2021,EPIC 212112321 rotation 40.13 days. Praesepe membership uncertain.,,6.0,3.0
+8,5536995701124833408,population,Hunt & Reffert 2023,NGC 2451A membership weight 0.533.,,13.8,5.9
+8,3338798900354729856,activity,Delfini et al. 2025,Table 2 Gaia and AllWISE match. Hα emission.,,5.4,3.4
+8,216609185151960576,disk,Yao et al. 2018,2MASS J03453345+3145553 disk code 1.,,13.4,3.4
+8,216609185151960576,disk,Young et al. 2015,Spitzer 496 Class II with 4.9 mJy at 24 μm.,,13.4,3.4
+10,5256984552342920832,binary,El-Badry et al. 2021,Both identifiers match. Projected separation 280.28 au.,,5.7,3.2
+11,3310612404379251840,population,Žerjal et al. 2023,Melotte 25 (Hyades) Table C.1 exact ID and four WISE magnitudes.,,5.3,3.0
+12,5327128785694305024,identity,Vioque et al. 2020,Gaia and AllWISE pairing. Other class weight 0.939.,,8.8,9.7
+12,3337298135702213376,spectrum,LAMOST DR11,Observation 627115022 also listed in DR7. M star.,,9.5,3.3
+13,4404112795931977984,excess,Mizuki et al. 2024,Exact EDR3 ID. W3 fluxes 34.251 and 3.673 mJy observed and predicted. Rank 2 of 373 by ratio. W4 flag zero.,,62.4,45.1
+13,4404112795931977984,excess,Fomichev 2026,Zenodo 23995362 v3 and 24047564 include this ID.,,62.4,45.1
+13,4404112795931977984,identity,Skydex,TIC 187412469 and 2MASS J15475261-0129565.,,62.4,45.1
+13,3216098140043280000,disk,Hernández et al. 2014,Table 8 Class II candidate 2MASS J05373456-0255588. Spitzer 24 μm magnitude 8.73 ± 0.04.,,5.3,3.0
+13,3216098140043280000,population,Kerr et al. 2023,SCYA 115 membership weight 0.495.,,5.3,3.0
+13,2011096416062822656,activity,Fratta et al. 2021,Gaia/IPHAS Hα excess entry.,,23.6,11.0
+13,5565023794403240960,population,Meingast et al. 2021,NGC 2451A membership list.,,10.8,5.0
+13,5565023794403240960,screen,Fomichev 2026,Zenodo 23995362 v3 untestable for lack of Legacy coverage.,,10.8,5.0
+13,5537721481882728576,identity,Medan et al. 2021,"Published AllWISE cross-match, no excess inference.",,5.8,4.7
+2,6074647919231574272,population,Kerr et al. 2023,SCYA 103 membership weight 0.99995.,,19.7,7.0
+6,5324420379321244032,population,Kerr et al. 2023,Vela region assignment SCYA 114.,,7.0,4.1
